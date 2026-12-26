@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Celebrity Face Matcher</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand-mark">
+      <span class="brand-emblem">AI</span>
+      <span class="brand-title">AI CELEBRITY FACE MATCHER</span>
+    </a>
+  </header>
+
+  <main class="page-main">
+    <section class="hero-intro">
+      <p class="eyebrow">Indian Cinema Edition</p>
+      <h1 class="hero-heading">Discover Your <span>Cinematic</span> Alter Egos</h1>
+      <p class="hero-subtitle">
+        Upload a clear portrait photograph to reveal your facial resemblance across Indian cinema's iconic Hero, Heroine, and Villain archetypes.
+      </p>
+    </section>
+
+    <section class="upload-shell" aria-label="Image Upload">
+      <input
+        type="file"
+        id="fileInput"
+        accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp"
+        hidden
+      />
+
+      <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Drag and drop an image or click to upload">
+        <div class="dropzone-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="17 8 12 3 7 8" />
+            <line x1="12" y1="3" x2="12" y2="15" />
+          </svg>
+        </div>
+        <h2 class="dropzone-title">Drop Your Portrait Here</h2>
+        <p class="dropzone-hint">Use a well-lit, front-facing photograph for best accuracy</p>
+        <div class="format-badges">
+          <span class="format-badge">JPG</span>
+          <span class="format-badge">JPEG</span>
+          <span class="format-badge">PNG</span>
+          <span class="format-badge">WEBP</span>
+        </div>
+        <button type="button" id="selectFileBtn" class="btn btn-outline">Select Image</button>
+      </div>
+
+      <div id="previewBox" class="preview-box">
+        <div class="preview-frame">
+          <img id="previewImage" src="" alt="Uploaded portrait preview" />
+        </div>
+        <p id="previewMeta" class="preview-meta"></p>
+        <div class="btn-row">
+          <button type="button" id="changeImageBtn" class="btn btn-outline">Change Image</button>
+          <button type="button" id="removeImageBtn" class="btn btn-ghost">Remove Image</button>
+        </div>
+      </div>
+
+      <div class="analyze-cta-wrap">
+        <button type="button" id="analyzeBtn" class="btn btn-gold" disabled>
+          ANALYZE MY FACE
+        </button>
+      </div>
+
+      <div id="errorBanner" class="error-banner" role="alert"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    AI Celebrity Face Matcher &mdash; Temporary photographs are automatically deleted after analysis.
+  </footer>
+
+  <script src="js/upload.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analyzing Face | AI Celebrity Face Matcher</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand-mark">
+      <span class="brand-emblem">AI</span>
+      <span class="brand-title">AI CELEBRITY FACE MATCHER</span>
+    </a>
+  </header>
+
+  <main class="page-main">
+    <section class="analysis-grid">
+      <div class="scanner-card">
+        <div class="scanner-viewport">
+          <img id="scanImage" src="" alt="Scanning uploaded portrait" />
+          <canvas id="landmarkCanvas" class="landmark-canvas"></canvas>
+          <div class="scan-beam" aria-hidden="true"></div>
+          <div class="scanner-corners" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="stages-panel">
+        <p class="eyebrow">Biometric Neural Pipeline</p>
+        <h1 class="stages-heading">AI Face Analysis</h1>
+        <p id="statusSubtitle" class="stages-sub">Initializing neural face analysis...</p>
+
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10" id="progressBar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <ul class="stage-list" id="stageList">
+          <li class="stage-item is-active" data-stage="1">
+            <span class="stage-dot">1</span>
+            <span>Uploading image</span>
+          </li>
+          <li class="stage-item" data-stage="2">
+            <span class="stage-dot">2</span>
+            <span>Detecting face</span>
+          </li>
+          <li class="stage-item" data-stage="3">
+            <span class="stage-dot">3</span>
+            <span>Extracting facial features</span>
+          </li>
+          <li class="stage-item" data-stage="4">
+            <span class="stage-dot">4</span>
+            <span>Comparing celebrity faces</span>
+          </li>
+          <li class="stage-item" data-stage="5">
+            <span class="stage-dot">5</span>
+            <span>Finding Hero, Heroine and Villain matches</span>
+          </li>
+        </ul>
+
+        <div id="analysisError" class="error-banner" role="alert"></div>
+        <div id="retryWrap" class="analyze-cta-wrap" style="display: none;">
+          <a href="index.html" class="btn btn-outline">Upload Another Photo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    AI Celebrity Face Matcher &mdash; Real-time facial embedding comparison.
+  </footer>
+
+  <script src="js/analysis.js"></script>
+</body>
+</html>

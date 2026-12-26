@@ -1,0 +1,224 @@
+{
+  "celebrities": [
+    {
+      "id": "hero_rajinikanth",
+      "full_name": "Rajinikanth",
+      "image_path": "hero/hero_rajinikanth.jpg",
+      "cinema_industry": "Tamil",
+      "category_eligibility": [
+        "hero"
+      ],
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Rajinikanth"
+    },
+    {
+      "id": "hero_prabhas",
+      "full_name": "Prabhas",
+      "image_path": "hero/hero_prabhas.jpg",
+      "cinema_industry": "Telugu",
+      "category_eligibility": [
+        "hero"
+      ],
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Prabhas"
+    },
+    {
+      "id": "hero_allu_arjun",
+      "full_name": "Allu Arjun",
+      "image_path": "hero/hero_allu_arjun.jpg",
+      "cinema_industry": "Telugu",
+      "category_eligibility": [
+        "hero"
+      ],
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://en.wikipedia.org/wiki/Allu_Arjun"
+    },
+    {
+      "id": "hero_mohanlal",
+      "full_name": "Mohanlal",
+      "image_path": "hero/hero_mohanlal.jpg",
+      "cinema_industry": "Malayalam",
+      "category_eligibility": [
+        "hero"
+      ],
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://en.wikipedia.org/wiki/Mohanlal"
+    },
+    {
+      "id": "hero_yash",
+      "full_name": "Yash",
+      "image_path": "hero/hero_yash.jpg",
+      "cinema_industry": "Kannada",
+      "category_eligibility": [
+        "hero"
+      ],
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Yash_(actor)"
+    },
+    {
+      "id": "hero_shah_rukh_khan",
+      "full_name": "Shah Rukh Khan",
+      "image_path": "hero/hero_shah_rukh_khan.jpg",
+      "cinema_industry": "Hindi",
+      "category_eligibility": [
+        "hero"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan"
+    },
+    {
+      "id": "hero_hrithik_roshan",
+      "full_name": "Hrithik Roshan",
+      "image_path": "hero/hero_hrithik_roshan.jpg",
+      "cinema_industry": "Hindi",
+      "category_eligibility": [
+        "hero"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Hrithik_Roshan"
+    },
+    {
+      "id": "heroine_nayanthara",
+      "full_name": "Nayanthara",
+      "image_path": "heroine/heroine_nayanthara.jpg",
+      "cinema_industry": "Tamil",
+      "category_eligibility": [
+        "heroine"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Nayanthara"
+    },
+    {
+      "id": "heroine_samantha",
+      "full_name": "Samantha Ruth Prabhu",
+      "image_path": "heroine/heroine_samantha.jpg",
+      "cinema_industry": "Telugu",
+      "category_eligibility": [
+        "heroine"
+      ],
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://en.wikipedia.org/wiki/Samantha_Ruth_Prabhu"
+    },
+    {
+      "id": "heroine_anushka_shetty",
+      "full_name": "Anushka Shetty",
+      "image_path": "heroine/heroine_anushka_shetty.jpg",
+      "cinema_industry": "Telugu",
+      "category_eligibility": [
+        "heroine"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Anushka_Shetty"
+    },
+    {
+      "id": "heroine_sai_pallavi",
+      "full_name": "Sai Pallavi",
+      "image_path": "heroine/heroine_sai_pallavi.jpg",
+      "cinema_industry": "Malayalam",
+      "category_eligibility": [
+        "heroine"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Sai_Pallavi"
+    },
+    {
+      "id": "heroine_rashmika_mandanna",
+      "full_name": "Rashmika Mandanna",
+      "image_path": "heroine/heroine_rashmika_mandanna.jpg",
+      "cinema_industry": "Kannada",
+      "category_eligibility": [
+        "heroine"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Rashmika_Mandanna"
+    },
+    {
+      "id": "heroine_deepika_padukone",
+      "full_name": "Deepika Padukone",
+      "image_path": "heroine/heroine_deepika_padukone.jpg",
+      "cinema_industry": "Hindi",
+      "category_eligibility": [
+        "heroine"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Deepika_Padukone"
+    },
+    {
+      "id": "heroine_alia_bhatt",
+      "full_name": "Alia Bhatt",
+      "image_path": "heroine/heroine_alia_bhatt.jpg",
+      "cinema_industry": "Hindi",
+      "category_eligibility": [
+        "heroine"
+      ],
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://en.wikipedia.org/wiki/Alia_Bhatt"
+    },
+    {
+      "id": "villain_vijay_sethupathi",
+      "full_name": "Vijay Sethupathi",
+      "image_path": "villain/villain_vijay_sethupathi.jpg",
+      "cinema_industry": "Tamil",
+      "category_eligibility": [
+        "villain"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Vijay_Sethupathi"
+    },
+    {
+      "id": "villain_fahadh_faasil",
+      "full_name": "Fahadh Faasil",
+      "image_path": "villain/villain_fahadh_faasil.jpg",
+      "cinema_industry": "Malayalam",
+      "category_eligibility": [
+        "villain"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Fahadh_Faasil"
+    },
+    {
+      "id": "villain_prakash_raj",
+      "full_name": "Prakash Raj",
+      "image_path": "villain/villain_prakash_raj.jpg",
+      "cinema_industry": "Tamil",
+      "category_eligibility": [
+        "villain"
+      ],
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://en.wikipedia.org/wiki/Prakash_Raj"
+    },
+    {
+      "id": "villain_rana_daggubati",
+      "full_name": "Rana Daggubati",
+      "image_path": "villain/villain_rana_daggubati.jpg",
+      "cinema_industry": "Telugu",
+      "category_eligibility": [
+        "villain"
+      ],
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Rana_Daggubati"
+    },
+    {
+      "id": "villain_sanjay_dutt",
+      "full_name": "Sanjay Dutt",
+      "image_path": "villain/villain_sanjay_dutt.jpg",
+      "cinema_industry": "Hindi",
+      "category_eligibility": [
+        "villain"
+      ],
+      "license": "CC BY 3.0",
+      "source_url": "https://en.wikipedia.org/wiki/Sanjay_Dutt"
+    },
+    {
+      "id": "villain_nawazuddin_siddiqui",
+      "full_name": "Nawazuddin Siddiqui",
+      "image_path": "villain/villain_nawazuddin_siddiqui.jpg",
+      "cinema_industry": "Hindi",
+      "category_eligibility": [
+        "villain"
+      ],
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://en.wikipedia.org/wiki/Nawazuddin_Siddiqui"
+    }
+  ]
+}

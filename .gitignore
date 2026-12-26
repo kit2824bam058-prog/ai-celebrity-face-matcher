@@ -1,0 +1,31 @@
+
+# Environment & Secrets
+.env
+.env.*
+*.env.local
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Temporary uploads & runtime caches
+backend/tmp_uploads/
+backend/results_store/
+uploads/
+temp/
+*.npz
+*.pkl
+*.log
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
